@@ -1,0 +1,12 @@
+.hvigor/
+.idea/
+oh_modules/
+build/
+**/build/
+local.properties
+*.hap
+*.app
+*.cer
+*.p7b
+*.p12
+__pycache__/
